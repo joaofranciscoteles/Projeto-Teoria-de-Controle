@@ -8,7 +8,7 @@ import control as ctrl
 
 K = 500        # ganho da planta
 tau = 4        # constante de tempo (meses)
-Kc = 0.0006357 # ganho proporcional estimado
+Kc = 0.00035 # ganho proporcional estimado
 
 # ===============================
 # Planta Gp(s) = 500 / [s(4s+1)]

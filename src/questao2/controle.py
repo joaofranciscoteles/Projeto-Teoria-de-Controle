@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 import control as ctrl
 
 K = 500
-Kc = 6.16e-4
+Kc = 3.5e-4
 
 Gp = ctrl.TransferFunction([K], [4, 1, 0])
 C = ctrl.TransferFunction([Kc], [1])
